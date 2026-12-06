@@ -1,0 +1,44 @@
+{
+  "note": "单一事实来源：OPML 与 GitHub Actions 抓取清单都由本文件生成，改这里即可，不要手改产物。",
+  "categories": ["01 实时快讯", "02 每日精选", "03 深度技术", "04 行业动态", "05 产品发布"],
+  "sources": [
+    { "slug": "x-openai", "cat": "01 实时快讯", "title": "X - OpenAI 官方", "via": "rsshub", "url": "/twitter/user/OpenAI", "home": "https://x.com/OpenAI" },
+    { "slug": "x-anthropic", "cat": "01 实时快讯", "title": "X - Anthropic 官方", "via": "rsshub", "url": "/twitter/user/AnthropicAI", "home": "https://x.com/AnthropicAI" },
+    { "slug": "x-deepmind", "cat": "01 实时快讯", "title": "X - Google DeepMind", "via": "rsshub", "url": "/twitter/user/GoogleDeepMind", "home": "https://x.com/GoogleDeepMind" },
+    { "slug": "x-metaai", "cat": "01 实时快讯", "title": "X - Meta AI", "via": "rsshub", "url": "/twitter/user/AIatMeta", "home": "https://x.com/AIatMeta" },
+    { "slug": "x-xai", "cat": "01 实时快讯", "title": "X - xAI", "via": "rsshub", "url": "/twitter/user/xai", "home": "https://x.com/xai" },
+    { "slug": "openai-news", "cat": "01 实时快讯", "title": "OpenAI 官方新闻", "via": "rsshub", "url": "/openai/news", "home": "https://openai.com/news/" },
+    { "slug": "anthropic-news", "cat": "01 实时快讯", "title": "Anthropic 官方新闻", "via": "rsshub", "url": "/anthropic/news", "home": "https://www.anthropic.com/news" },
+    { "slug": "google-ai-blog", "cat": "01 实时快讯", "title": "Google AI 官方博客", "via": "direct", "url": "https://blog.google/technology/ai/rss/", "home": "https://blog.google/technology/ai/" },
+    { "slug": "qbitai", "cat": "01 实时快讯", "title": "量子位", "via": "direct", "url": "https://www.qbitai.com/feed", "home": "https://www.qbitai.com/" },
+    { "slug": "techcrunch-ai", "cat": "01 实时快讯", "title": "TechCrunch AI", "via": "direct", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "home": "https://techcrunch.com/category/artificial-intelligence/" },
+
+    { "slug": "openai-research", "cat": "02 每日精选", "title": "OpenAI Research", "via": "rsshub", "url": "/openai/research", "home": "https://openai.com/research/" },
+    { "slug": "deepmind-blog", "cat": "02 每日精选", "title": "Google DeepMind 博客", "via": "rsshub", "url": "/deepmind/blog", "home": "https://deepmind.google/blog/" },
+    { "slug": "import-ai", "cat": "02 每日精选", "title": "Import AI (Jack Clark)", "via": "direct", "url": "https://importai.substack.com/feed", "home": "https://importai.substack.com/" },
+    { "slug": "one-useful-thing", "cat": "02 每日精选", "title": "One Useful Thing (Ethan Mollick)", "via": "direct", "url": "https://www.oneusefulthing.org/feed", "home": "https://www.oneusefulthing.org/" },
+    { "slug": "simon-willison", "cat": "02 每日精选", "title": "Simon Willison 博客", "via": "direct", "url": "https://simonwillison.net/atom/everything/", "home": "https://simonwillison.net/" },
+
+    { "slug": "anthropic-engineering", "cat": "03 深度技术", "title": "Anthropic Engineering", "via": "rsshub", "url": "/anthropic/engineering", "home": "https://www.anthropic.com/engineering" },
+    { "slug": "anthropic-research", "cat": "03 深度技术", "title": "Anthropic Research", "via": "rsshub", "url": "/anthropic/research", "home": "https://www.anthropic.com/research" },
+    { "slug": "google-research", "cat": "03 深度技术", "title": "Google Research", "via": "rsshub", "url": "/google/research", "home": "https://research.google/blog/" },
+    { "slug": "lilian-weng", "cat": "03 深度技术", "title": "Lilian Weng 博客", "via": "direct", "url": "https://lilianweng.github.io/index.xml", "home": "https://lilianweng.github.io/" },
+    { "slug": "hf-blog", "cat": "03 深度技术", "title": "Hugging Face 博客", "via": "direct", "url": "https://huggingface.co/blog/feed.xml", "home": "https://huggingface.co/blog" },
+    { "slug": "x-karpathy", "cat": "03 深度技术", "title": "X - Andrej Karpathy", "via": "rsshub", "url": "/twitter/user/karpathy", "home": "https://x.com/karpathy" },
+    { "slug": "x-jimfan", "cat": "03 深度技术", "title": "X - Jim Fan (NVIDIA)", "via": "rsshub", "url": "/twitter/user/DrJimFan", "home": "https://x.com/DrJimFan" },
+
+    { "slug": "meta-ai-blog", "cat": "04 行业动态", "title": "Meta AI 博客", "via": "rsshub", "url": "/meta/ai/blog", "home": "https://ai.meta.com/blog/" },
+    { "slug": "zhihu-hot", "cat": "04 行业动态", "title": "知乎热榜", "via": "rsshub", "url": "/zhihu/hot", "home": "https://www.zhihu.com/hot" },
+    { "slug": "x-demishassabis", "cat": "04 行业动态", "title": "X - Demis Hassabis", "via": "rsshub", "url": "/twitter/user/demishassabis", "home": "https://x.com/demishassabis" },
+    { "slug": "x-clement", "cat": "04 行业动态", "title": "X - Clement Delangue (HF)", "via": "rsshub", "url": "/twitter/user/ClementDelangue", "home": "https://x.com/ClementDelangue" },
+
+    { "slug": "openai-dev-blog", "cat": "05 产品发布", "title": "OpenAI Developers 博客", "via": "rsshub", "url": "/openai/developers/blog", "home": "https://developers.openai.com/blog" },
+    { "slug": "yt-openai", "cat": "05 产品发布", "title": "YouTube - OpenAI", "via": "rsshub", "url": "/youtube/user/@OpenAI", "home": "https://www.youtube.com/@OpenAI" },
+    { "slug": "yt-anthropic", "cat": "05 产品发布", "title": "YouTube - Anthropic", "via": "rsshub", "url": "/youtube/user/@anthropic-ai", "home": "https://www.youtube.com/@anthropic-ai" },
+    { "slug": "yt-deepmind", "cat": "05 产品发布", "title": "YouTube - Google DeepMind", "via": "rsshub", "url": "/youtube/user/@GoogleDeepMind", "home": "https://www.youtube.com/@GoogleDeepMind" },
+    { "slug": "yt-meta", "cat": "05 产品发布", "title": "YouTube - Meta", "via": "rsshub", "url": "/youtube/user/@meta", "home": "https://www.youtube.com/@meta" },
+    { "slug": "yt-xai", "cat": "05 产品发布", "title": "YouTube - xAI", "via": "rsshub", "url": "/youtube/user/@xai", "home": "https://www.youtube.com/@xai" },
+    { "slug": "gh-openai-python", "cat": "05 产品发布", "title": "GitHub Releases - openai-python", "via": "direct", "url": "https://github.com/openai/openai-python/releases.atom", "home": "https://github.com/openai/openai-python/releases" },
+    { "slug": "gh-anthropic-sdk", "cat": "05 产品发布", "title": "GitHub Releases - anthropic-sdk-python", "via": "direct", "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom", "home": "https://github.com/anthropics/anthropic-sdk-python/releases" }
+  ]
+}

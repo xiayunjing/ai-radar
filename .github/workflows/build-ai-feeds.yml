@@ -1,0 +1,80 @@
+name: build-ai-feeds
+
+on:
+  schedule:
+    # 每 20 分钟一轮（GitHub cron 最小 5 分钟，20 分钟更稳、不易被限流）
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ai-feeds
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.23.0
+
+      - name: 拉取 RSSHub
+        run: git clone --depth 1 https://github.com/DIYgod/RSSHub.git rsshub
+
+      - name: 缓存 RSSHub 依赖
+        uses: actions/cache@v4
+        with:
+          path: rsshub/node_modules
+          key: rsshub-nm-${{ hashFiles('rsshub/pnpm-lock.yaml') }}
+
+      - name: 安装 RSSHub 依赖
+        run: cd rsshub && pnpm install --frozen-lockfile
+
+      - name: 启动 RSSHub
+        run: |
+          cd rsshub
+          PORT=1200 NODE_ENV=dev nohup pnpm dev > /tmp/rsshub.log 2>&1 &
+          for i in $(seq 1 60); do
+            if curl -sf -o /dev/null http://127.0.0.1:1200/; then echo "RSSHub 就绪"; exit 0; fi
+            sleep 2
+          done
+          echo "RSSHub 启动失败"; tail -50 /tmp/rsshub.log; exit 1
+
+      - name: 抓取全部源为静态 XML
+        run: node tools/dump-feeds.mjs
+
+      - name: 生成云端版 OPML 与首页
+        run: |
+          PAGES="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+          node tools/build-opml.mjs --mode pages --pages "$PAGES" --out public/ai-frontier.opml
+          node tools/build-index.mjs --pages "$PAGES" --out public/index.html
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
