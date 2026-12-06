@@ -77,6 +77,16 @@ jobs:
           node tools/build-opml.mjs --mode pages --pages "$PAGES" --out public/ai-frontier.opml
           node tools/build-index.mjs --pages "$PAGES" --out public/index.html
 
+      - name: 合并本地报告（仓库中存在 report/ 时）
+        run: |
+          if [ -d report ]; then
+            mkdir -p public/report
+            cp -r report/. public/report/
+            echo "已合并 report/ 到 public/report/"
+          else
+            echo "无 report/，跳过"
+          fi
+
       - uses: actions/configure-pages@v5
         with:
           enablement: true
