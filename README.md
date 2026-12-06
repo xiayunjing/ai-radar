@@ -42,10 +42,11 @@ GitHub Actions（每 20 分钟）
 ## 已知限制
 
 - **不是秒级实时**：刷新周期 20 分钟，属准实时。
-- **X 走的是免登录通道**：单账号每次只能拿到最近约 5 条。要完整时间线需在仓库 Secrets 配置 `TWITTER_AUTH_TOKEN`，但该 token 会周期性失效，需要人工重新导出。
+- **X 源默认关闭**：X 封禁机房 IP，GitHub Actions 上所有 X 路由均返回 503（实测，见首次运行日志）。家用宽带可以抓到，但无法 7×24。当前用 Techmeme / The Verge AI / The Decoder / TLDR AI / MIT Tech Review 补位。要恢复 X：在仓库 Secrets 增加 `TWITTER_AUTH_TOKEN`（你的 X 登录 cookie），然后把 `sources.json` 里对应条目的 `disabled` 删掉。该 token 数周至数月会失效，需人工重新导出。
 - **知乎只能取热榜**：按话题抓取需要 `ZHIHU_COOKIES` 且依赖浏览器内核，成本过高，未启用。热榜是全站内容，需在阅读器侧用关键词过滤。
 - **arXiv 未接入**：RSSHub 路由与官方 RSS 从本网络均返回 403/503。
 - **Reddit 未接入**：`reddit.com/r/*/.rss` 对机房 IP 返回 429。
+- **某条源临时失败时沿用上一轮文件**，不会让订阅地址变成 404；状态页会把它标黄。
 - GitHub Actions 的 cron 在高峰期可能延迟，极端情况下会跳过某一轮。
 
 ## 增删信源

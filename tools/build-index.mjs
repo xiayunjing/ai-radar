@@ -19,7 +19,7 @@ const okOf = (slug) => report.report.find((r) => r.slug === slug);
 
 const rows = cfg.categories
     .map((cat) => {
-        const items = cfg.sources.filter((s) => s.cat === cat);
+        const items = cfg.sources.filter((s) => s.cat === cat && !s.disabled);
         const lis = items
             .map((s) => {
                 const r = okOf(s.slug);

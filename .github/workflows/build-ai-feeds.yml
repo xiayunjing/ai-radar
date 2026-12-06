@@ -24,6 +24,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: 恢复上一轮抓取结果（某条源临时失败时沿用它，避免订阅地址变 404）
+        uses: actions/cache/restore@v4
+        with:
+          path: public/feeds
+          key: feeds-${{ github.run_id }}
+          restore-keys: feeds-
+
       - uses: actions/setup-node@v4
         with:
           node-version: '26'
@@ -56,6 +63,13 @@ jobs:
 
       - name: 抓取全部源为静态 XML
         run: node tools/dump-feeds.mjs
+
+      - name: 保存本轮抓取结果
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: public/feeds
+          key: feeds-${{ github.run_id }}
 
       - name: 生成云端版 OPML 与首页
         run: |

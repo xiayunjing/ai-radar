@@ -36,7 +36,7 @@ const lines = [
 ];
 
 for (const cat of cfg.categories) {
-    const items = cfg.sources.filter((s) => s.cat === cat);
+    const items = cfg.sources.filter((s) => s.cat === cat && !s.disabled);
     if (!items.length) continue;
     lines.push(`    <outline text="${esc(cat)}" title="${esc(cat)}">`);
     for (const s of items) {

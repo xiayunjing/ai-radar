@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const cfg = JSON.parse(readFileSync('sources.json', 'utf8'));
@@ -6,7 +6,7 @@ const RSSHUB = process.env.RSSHUB_BASE || 'http://127.0.0.1:1200';
 const OUT_DIR = 'public/feeds';
 mkdirSync(OUT_DIR, { recursive: true });
 
-const only = cfg.sources.filter((s) => s.via === 'rsshub');
+const only = cfg.sources.filter((s) => s.via === 'rsshub' && !s.disabled);
 console.log(`待抓取 RSSHub 源：${only.length} 条`);
 
 const report = [];
@@ -22,8 +22,10 @@ for (const s of only) {
         report.push({ slug: s.slug, ok: true, items: n });
         console.log(`PASS  ${s.slug.padEnd(24)} ${n} 条`);
     } catch (e) {
-        report.push({ slug: s.slug, ok: false, err: String(e.message).slice(0, 80) });
-        console.log(`FAIL  ${s.slug.padEnd(24)} ${String(e.message).slice(0, 80)}`);
+        // 失败时保留上一轮文件，避免订阅地址变成 404
+        const kept = existsSync(join(OUT_DIR, `${s.slug}.xml`));
+        report.push({ slug: s.slug, ok: false, keptPrev: kept, err: String(e.message).slice(0, 80) });
+        console.log(`FAIL  ${s.slug.padEnd(24)} ${String(e.message).slice(0, 80)}${kept ? '（沿用上一轮）' : ''}`);
     }
 }
 

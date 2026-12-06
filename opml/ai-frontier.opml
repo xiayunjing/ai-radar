@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AI 前沿情报站 - 一手信息源</title>
+    <dateCreated>Sat, 05 Dec 2026 23:40:00 GMT</dateCreated>
+    <ownerName>local-rsshub</ownerName>
+    <docs>http://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="01 实时快讯" title="01 实时快讯">
+      <outline type="rss" text="X - OpenAI 官方" title="X - OpenAI 官方" xmlUrl="http://127.0.0.1:1200/twitter/user/OpenAI" htmlUrl="https://x.com/OpenAI"/>
+      <outline type="rss" text="X - Anthropic 官方" title="X - Anthropic 官方" xmlUrl="http://127.0.0.1:1200/twitter/user/AnthropicAI" htmlUrl="https://x.com/AnthropicAI"/>
+      <outline type="rss" text="X - Google DeepMind" title="X - Google DeepMind" xmlUrl="http://127.0.0.1:1200/twitter/user/GoogleDeepMind" htmlUrl="https://x.com/GoogleDeepMind"/>
+      <outline type="rss" text="X - Meta AI" title="X - Meta AI" xmlUrl="http://127.0.0.1:1200/twitter/user/AIatMeta" htmlUrl="https://x.com/AIatMeta"/>
+      <outline type="rss" text="X - xAI" title="X - xAI" xmlUrl="http://127.0.0.1:1200/twitter/user/xai" htmlUrl="https://x.com/xai"/>
+      <outline type="rss" text="OpenAI 官方新闻" title="OpenAI 官方新闻" xmlUrl="http://127.0.0.1:1200/openai/news" htmlUrl="https://openai.com/news/"/>
+      <outline type="rss" text="Anthropic 官方新闻" title="Anthropic 官方新闻" xmlUrl="http://127.0.0.1:1200/anthropic/news" htmlUrl="https://www.anthropic.com/news"/>
+      <outline type="rss" text="Google AI 官方博客" title="Google AI 官方博客" xmlUrl="https://blog.google/technology/ai/rss/" htmlUrl="https://blog.google/technology/ai/"/>
+      <outline type="rss" text="量子位" title="量子位" xmlUrl="https://www.qbitai.com/feed" htmlUrl="https://www.qbitai.com/"/>
+      <outline type="rss" text="TechCrunch AI" title="TechCrunch AI" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/" htmlUrl="https://techcrunch.com/category/artificial-intelligence/"/>
+    </outline>
+
+    <outline text="02 每日精选" title="02 每日精选">
+      <outline type="rss" text="OpenAI Research" title="OpenAI Research" xmlUrl="http://127.0.0.1:1200/openai/research" htmlUrl="https://openai.com/research/"/>
+      <outline type="rss" text="Google DeepMind 博客" title="Google DeepMind 博客" xmlUrl="http://127.0.0.1:1200/deepmind/blog" htmlUrl="https://deepmind.google/blog/"/>
+      <outline type="rss" text="Import AI (Jack Clark)" title="Import AI (Jack Clark)" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com/"/>
+      <outline type="rss" text="One Useful Thing (Ethan Mollick)" title="One Useful Thing (Ethan Mollick)" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org/"/>
+      <outline type="rss" text="Simon Willison 博客" title="Simon Willison 博客" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/"/>
+    </outline>
+
+    <outline text="03 深度技术" title="03 深度技术">
+      <outline type="rss" text="Anthropic Engineering" title="Anthropic Engineering" xmlUrl="http://127.0.0.1:1200/anthropic/engineering" htmlUrl="https://www.anthropic.com/engineering"/>
+      <outline type="rss" text="Anthropic Research" title="Anthropic Research" xmlUrl="http://127.0.0.1:1200/anthropic/research" htmlUrl="https://www.anthropic.com/research"/>
+      <outline type="rss" text="Google Research" title="Google Research" xmlUrl="http://127.0.0.1:1200/google/research" htmlUrl="https://research.google/blog/"/>
+      <outline type="rss" text="Lilian Weng 博客" title="Lilian Weng 博客" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io/"/>
+      <outline type="rss" text="Hugging Face 博客" title="Hugging Face 博客" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog"/>
+      <outline type="rss" text="X - Andrej Karpathy" title="X - Andrej Karpathy" xmlUrl="http://127.0.0.1:1200/twitter/user/karpathy" htmlUrl="https://x.com/karpathy"/>
+      <outline type="rss" text="X - Jim Fan (NVIDIA)" title="X - Jim Fan (NVIDIA)" xmlUrl="http://127.0.0.1:1200/twitter/user/DrJimFan" htmlUrl="https://x.com/DrJimFan"/>
+    </outline>
+
+    <outline text="04 行业动态" title="04 行业动态">
+      <outline type="rss" text="Meta AI 博客" title="Meta AI 博客" xmlUrl="http://127.0.0.1:1200/meta/ai/blog" htmlUrl="https://ai.meta.com/blog/"/>
+      <outline type="rss" text="知乎热榜" title="知乎热榜" xmlUrl="http://127.0.0.1:1200/zhihu/hot" htmlUrl="https://www.zhihu.com/hot"/>
+      <outline type="rss" text="X - Demis Hassabis" title="X - Demis Hassabis" xmlUrl="http://127.0.0.1:1200/twitter/user/demishassabis" htmlUrl="https://x.com/demishassabis"/>
+      <outline type="rss" text="X - Clement Delangue (HF)" title="X - Clement Delangue (HF)" xmlUrl="http://127.0.0.1:1200/twitter/user/ClementDelangue" htmlUrl="https://x.com/ClementDelangue"/>
+    </outline>
+
+    <outline text="05 产品发布" title="05 产品发布">
+      <outline type="rss" text="OpenAI Developers 博客" title="OpenAI Developers 博客" xmlUrl="http://127.0.0.1:1200/openai/developers/blog" htmlUrl="https://developers.openai.com/blog"/>
+      <outline type="rss" text="YouTube - OpenAI" title="YouTube - OpenAI" xmlUrl="http://127.0.0.1:1200/youtube/user/@OpenAI" htmlUrl="https://www.youtube.com/@OpenAI"/>
+      <outline type="rss" text="YouTube - Anthropic" title="YouTube - Anthropic" xmlUrl="http://127.0.0.1:1200/youtube/user/@anthropic-ai" htmlUrl="https://www.youtube.com/@anthropic-ai"/>
+      <outline type="rss" text="YouTube - Google DeepMind" title="YouTube - Google DeepMind" xmlUrl="http://127.0.0.1:1200/youtube/user/@GoogleDeepMind" htmlUrl="https://www.youtube.com/@GoogleDeepMind"/>
+      <outline type="rss" text="YouTube - Meta" title="YouTube - Meta" xmlUrl="http://127.0.0.1:1200/youtube/user/@meta" htmlUrl="https://www.youtube.com/@meta"/>
+      <outline type="rss" text="YouTube - xAI" title="YouTube - xAI" xmlUrl="http://127.0.0.1:1200/youtube/user/@xai" htmlUrl="https://www.youtube.com/@xai"/>
+      <outline type="rss" text="GitHub Releases - openai-python" title="GitHub Releases - openai-python" xmlUrl="https://github.com/openai/openai-python/releases.atom" htmlUrl="https://github.com/openai/openai-python/releases"/>
+      <outline type="rss" text="GitHub Releases - anthropic-sdk-python" title="GitHub Releases - anthropic-sdk-python" xmlUrl="https://github.com/anthropics/anthropic-sdk-python/releases.atom" htmlUrl="https://github.com/anthropics/anthropic-sdk-python/releases"/>
+    </outline>
+  </body>
+</opml>
