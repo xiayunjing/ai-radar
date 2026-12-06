@@ -63,7 +63,7 @@ const html = `<!doctype html>
 <body>
 <main>
   <h1>AI 前沿情报站</h1>
-  <div class="meta">最近一次抓取：${stamp} · 数据由 GitHub Actions 定时生成 · 订阅入口 <a href="./ai-frontier.opml">ai-frontier.opml</a></div>
+  <div class="meta">最近一次抓取：${stamp} · 数据由 GitHub Actions 定时生成 · 订阅入口 <a href="./ai-frontier.opml">ai-frontier.opml</a> · <a href="./report/">今日 AI 报告</a></div>
 ${rows}
   <footer>每条源对应一个静态 XML，可直接导入任意 RSS 阅读器。刷新周期约 20 分钟。</footer>
 </main>
