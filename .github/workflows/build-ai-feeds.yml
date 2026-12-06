@@ -4,6 +4,8 @@ on:
   schedule:
     # 每 20 分钟一轮（GitHub cron 最小 5 分钟，20 分钟更稳、不易被限流）
     - cron: '*/20 * * * *'
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
